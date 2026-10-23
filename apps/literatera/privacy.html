@@ -1,1 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - Literatera</title>
+    <style>
+        :root {
+            --primary: #8a5a2b;
+            --primary-strong: #6b421d;
+            --canvas: #fbf8f1;
+            --surface: #ffffff;
+            --ink: #2c2a28;
+            --muted: #736b63;
+            --line: #e8dfd1;
+        }
+        * { box-sizing: border-box; }
+        body {
+            max-width: 840px;
+            margin: 0 auto;
+            padding: 28px 20px 48px;
+            background: var(--canvas);
+            color: var(--ink);
+            font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.75;
+        }
+        main {
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: var(--surface);
+            padding: 32px;
+            box-shadow: 0 4px 16px rgba(100, 80, 60, 0.04);
+        }
+        h1 {
+            margin: 0 0 14px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid var(--primary);
+            color: var(--primary-strong);
+            font-size: 26px;
+            letter-spacing: 0.02em;
+        }
+        h2 {
+            font-size: 19px;
+            margin-top: 28px;
+            color: var(--primary-strong);
+        }
+        p, li {
+            font-size: 15px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .date {
+            color: var(--muted);
+            font-size: 14px;
+            text-align: right;
+            margin-bottom: 24px;
+        }
+        .language-divider {
+            margin: 44px 0 32px;
+            border: 0;
+            border-top: 1px solid var(--line);
+        }
+    </style>
+</head>
+<body>
+<main>
+    <h1>プライバシーポリシー</h1>
+    <p class="date">制定日：2026年10月22日</p>
 
+    <p>Literatera（以下、「本アプリ」といいます）は、ユーザーの個人情報の重要性を認識し、プライバシーの保護に最大限の配慮を行っています。本アプリにおける情報の取り扱いについて、以下のとおりプライバシーポリシー（以下、「本ポリシー」といいます）を定めます。</p>
+
+    <h2>1. 収集する情報とその保管</h2>
+    <p>本アプリは、<strong>ユーザーの個人情報を収集・追跡・外部送信しません</strong>。アカウント登録、ログイン、個人情報の入力は一切不要です。</p>
+    <p>ユーザーが入力・保存する読書データ（読書進捗、最近読んだ作品、お気に入り、しおり、保存した名文・引用、フォント・文字サイズ・行間・余白・テーマなどの読書設定）は、すべてユーザーの端末内ローカルストレージ（UserDefaults等）にのみ安全に保存されます。開発者が管理する外部サーバーへ送信または蓄積されることはありません。</p>
+
+    <h2>2. 外部ネットワーク通信の範囲と目的</h2>
+    <p>本アプリが行うネットワーク通信は、以下の目的に限定されており、ユーザーのプライバシー情報を付加して送信することはありません。</p>
+    <ul>
+        <li><strong>青空文庫およびProject Gutenbergからの作品取得:</strong> 作品のカタログインデックスの検索、および選択された作品本文（HTMLまたはテキスト）をダウンロードする際にのみ、該当する公開アーカイブサーバーへ直接アクセスします。ユーザーの検索履歴、読書履歴、保存した引用文などの個人データが外部へ送信されることはありません。</li>
+    </ul>
+
+    <h2>3. 音声・オーディオ機能の取り扱い</h2>
+    <p>本アプリは心地よい読書体験を提供するために環境音ミキサーおよび音声読み上げ機能を備えていますが、マイクや録音機能は一切使用しません。</p>
+    <ul>
+        <li><strong>環境音ミキサー:</strong> 雨音、波音、風音、ホワイトノイズ、焚き火などの環境音は、端末内の音声処理（AVFoundationおよび独自のDSPアルゴリズム）によってリアルタイム生成されます。外部の音声配信サーバーへの接続や、録音データの取得・送信は行われません。</li>
+        <li><strong>バックグラウンド再生:</strong> 端末の画面ロック中も環境音再生を維持するために <code>UIBackgroundModes/audio</code> を利用しています。これはオーディオ再生を継続するためのシステム設定であり、バックグラウンドでの情報収集や録音は一切行われません。</li>
+        <li><strong>端末内音声読み上げ:</strong> 本文の読み上げ機能は、iOS標準の <code>AVSpeechSynthesizer</code> を用いて端末ローカルで音声を合成します。本文データや読み上げ音声を外部のクラウドAIやサードパーティAPIへ送信することはありません。</li>
+    </ul>
+
+    <h2>4. 分析ツール・トラッキング・広告SDK</h2>
+    <p>本アプリには、サードパーティ製の行動分析トラッカー、広告配信モジュール、およびユーザー行動を追跡するSDK（Google Analytics, Firebase, Facebook SDK等）は一切組み込まれておりません。ユーザーの識別子（IDFA等）の取得やトラッキング行為も行いません。</p>
+
+    <h2>5. データの削除と端末移行</h2>
+    <p>本アプリのすべてのデータ（読書履歴、しおり、引用、設定）は、本アプリを端末からアンインストール（削除）することで完全に消去されます。</p>
+
+    <h2>6. 免責事項</h2>
+    <p>本アプリの利用に関して生じた直接的または間接的なトラブル・損害について、開発者は適用法令の許容する範囲において一切の責任を負いかねますのでご了承ください。</p>
+
+    <h2>7. プライバシーポリシーの変更</h2>
+    <p>本ポリシーの内容は、法令の改正やアプリの仕様改善に伴い、ユーザーへの事前通知なく改定されることがあります。改定された最新のプライバシーポリシーは、本ページに掲載された時点より適用されます。</p>
+
+    <h2>8. お問い合わせ窓口</h2>
+    <p>本ポリシーに関するご質問やお問い合わせは、App Storeのサポート窓口または開発者連絡先までお願いいたします。</p>
+
+    <hr class="language-divider">
+
+    <h1>Privacy Policy</h1>
+    <p class="date">Established: October 22, 2026</p>
+
+    <p>Literatera (the "App") respects and protects the privacy of its users. This Privacy Policy (the "Policy") outlines how information is handled within the App.</p>
+
+    <h2>1. Information Collected and Storage</h2>
+    <p>The App <strong>does not collect, track, or transmit any personally identifiable information</strong>. No account creation, login, or personal profile is required to use the App.</p>
+    <p>All data generated through your reading activities (such as reading progress, recently read books, bookmarks, favorites, saved quotes, and typography or theme preferences) is stored strictly on your local device (via UserDefaults and local storage). None of this data is transmitted to or stored on external servers managed by the developer.</p>
+
+    <h2>2. Network Communications and Purposes</h2>
+    <p>The App connects to external networks solely for the following specific purposes, without appending any identifying user information:</p>
+    <ul>
+        <li><strong>Retrieving Works from Aozora Bunko & Project Gutenberg:</strong> The App connects directly to the public servers of Aozora Bunko and Project Gutenberg only when searching public catalogs or downloading selected literary texts (HTML/text). Search terms, reading histories, and saved quotes are never transmitted to external services.</li>
+    </ul>
+
+    <h2>3. Audio and Sound Features</h2>
+    <p>The App provides ambient sound mixing and text-to-speech to enrich your reading environment, without ever recording or accessing the microphone.</p>
+    <ul>
+        <li><strong>Ambient Sound Mixer:</strong> Ambient sounds (rain, waves, wind, white noise, campfire) are synthesized in real time on-device using AVFoundation and digital signal processing (DSP) algorithms. No external audio streaming servers are contacted, and no audio recording takes place.</li>
+        <li><strong>Background Audio:</strong> The App utilizes <code>UIBackgroundModes/audio</code> to keep ambient sounds playing while your screen is locked. This permission is solely for audio playback and does not collect or transmit background data.</li>
+        <li><strong>On-Device Text-to-Speech:</strong> The read-aloud feature uses Apple's native <code>AVSpeechSynthesizer</code> engine entirely on-device. Book contents and synthesized audio are never sent to external cloud speech services.</li>
+    </ul>
+
+    <h2>4. Analytics, Tracking, and Advertising SDKs</h2>
+    <p>The App contains no third-party tracking software, advertising networks, or user profiling analytics SDKs (such as Google Analytics, Firebase, or Facebook SDK). We do not collect IDFA (Identifier for Advertisers) or track users across other apps or websites.</p>
+
+    <h2>5. Data Deletion</h2>
+    <p>Because all data is stored locally on your device, deleting (uninstalling) the App will permanently remove all associated reading data, quotes, and settings from your device.</p>
+
+    <h2>6. Disclaimer</h2>
+    <p>The developer shall not be held liable for any direct or indirect damages or complications arising from the use of the App, to the maximum extent permitted by applicable law.</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>This Policy may be updated to reflect app improvements or legal adjustments without prior notice. The revised policy takes effect immediately upon publication on this page.</p>
+
+    <h2>8. Contact</h2>
+    <p>For any inquiries or feedback regarding this Privacy Policy, please reach out via the App Store support link or developer contact channels.</p>
+</main>
+</body>
+</html>
