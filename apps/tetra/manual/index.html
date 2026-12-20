@@ -9,7 +9,7 @@
       content="TXT samplerの画面構成、SAMPLE・SEQUENCE・PROJECTモード、設定、プラン比較、FAQを実画面とともに説明する公式オンラインマニュアルです。"
     />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" href="../LP/assets/tetra_logo.png" />
+    <link rel="icon" href="./assets/tetra_logo.png" />
     <link rel="stylesheet" href="./styles.css?v=20260728" />
   </head>
   <body>
@@ -62,6 +62,7 @@
           <li><a href="#sample">「SAMPLE」モード</a></li>
           <li><a href="#slice">SLICE</a></li>
           <li><a href="#sequence">「SEQUENCE」モード</a></li>
+          <li><a href="#fx">Performance FX</a></li>
           <li><a href="#project">「PROJECT」モード</a></li>
           <li><a href="#settings">設定モード</a></li>
           <li><a href="#midi-settings">MIDI設定</a></li>
@@ -82,7 +83,7 @@
               <p class="cover-model">TXT sampler / TT-404</p>
               <h1 id="manual-title">取扱説明書</h1>
             </div>
-            <p class="cover-version">バージョン 1.5.2 / 更新 2026-08-11</p>
+            <p class="cover-version">バージョン 2.0 / 更新 2026-12-20</p>
           </div>
 
           <figure class="cover-art">
@@ -250,8 +251,8 @@
               <li>
                 <span>1</span>
                 <div>
-                  <strong>プロジェクト表示</strong>
-                  <p>現在のプロジェクト名、ヘルプ、設定を表示します。ヘルプからオンラインマニュアルまたはサポートフォームを選んで開けます。</p>
+                  <strong>プロジェクト表示・ヘッダー操作</strong>
+                  <p>現在のプロジェクト名、右隣の反転色四角 <span class="control-label">FX</span> ボタン（Performance FX開閉）、保存マーク（保存状態確認・今すぐ保存・元に戻す／やり直す・演奏ロック）、ヘルプ（クイックガイド／オンラインマニュアル／サポートフォーム）、設定を表示します。</p>
                 </div>
               </li>
               <li>
@@ -393,8 +394,8 @@
               <li>
                 <span>6</span>
                 <div>
-                  <strong>TRANSPORTタブ</strong>
-                  <p>下部から再生・停止などの操作を開きます。</p>
+                  <strong>下部トランスポート・ドロワー操作</strong>
+                  <p>常設の下部バーから <span class="control-label">PLAY</span>／<span class="control-label">STOP</span>、<span class="control-label">TRANSPORT</span>（BPM・録音設定）、<span class="control-label">CTRL</span>（ノブ）、<span class="control-label">PAD</span>（パッドオプション）を操作します。上部バーのプロジェクト名右にある <span class="control-label">FX</span> ボタンや保存マークから、Performance FX・Undo／Redo・演奏ロックも利用できます。</p>
                 </div>
               </li>
             </ol>
@@ -940,9 +941,64 @@
         </section>
 
 
-        <section id="project" class="manual-section">
+        <section id="fx" class="manual-section">
           <div class="section-heading">
             <p class="section-number">06</p>
+            <div>
+              <p class="eyebrow">PERFORMANCE FX</p>
+              <h2>Performance FX<br />全モードで<wbr />リアルタイムに<wbr />エフェクトを掛ける</h2>
+            </div>
+          </div>
+
+          <p>
+            ヘッダーのプロジェクト名右にある反転色四角の <span class="control-label">FX</span> ボタンをタップすると、<strong>SAMPLE・SEQUENCE・PROJECT のどのモードからでも</strong> LCD エリアにリアルタイム XY パッドを表示できます。パッドを叩いたりシーケンスを再生したりしながら、そのまま指でエフェクトを掛けられます。
+          </p>
+
+          <h3>FXを開く・閉じる</h3>
+          <ol class="compact-steps">
+            <li>ヘッダーのプロジェクト名右にある <span class="control-label">FX</span> ボタンをタップします（FX表示中は枠線表示に切り替わります）。</li>
+            <li>LCD 下部メニューから <span class="control-label">FILTER</span>、<span class="control-label">BITCRUSH</span>、<span class="control-label">REVERSE</span> のいずれかを選びます。</li>
+            <li>XY パッドをタッチ＆ドラッグするとリアルタイムにエフェクトが掛かり、指を離すと原音へ滑らかに戻ります。</li>
+            <li>終了するときは、LCD 下部の <span class="control-label">BACK</span>、<span class="control-label">FX</span> ボタンの再タップ、またはモードボタン（SAMPLE／SEQUENCE／PROJECT）を押して元の画面へ戻ります。</li>
+          </ol>
+
+          <div class="card-grid card-grid-three">
+            <article class="feature-card">
+              <span class="card-kicker">FILTER</span>
+              <h4>フィルター</h4>
+              <p>横軸（X）でカットオフ周波数（LOW〜HIGH）、縦軸（Y）でレゾナンスを操作します。</p>
+            </article>
+            <article class="feature-card">
+              <span class="card-kicker">BITCRUSH</span>
+              <h4>ビットクラッシュ</h4>
+              <p>横軸（X）でビット数・サンプルレートの荒さ（CLEAN〜CRUSH）、縦軸（Y）でかかり具合（FX MIX）を操作します。</p>
+            </article>
+            <article class="feature-card">
+              <span class="card-kicker">REVERSE</span>
+              <h4>リバースリピート</h4>
+              <p>横軸（X）でテンポ同期の分割幅（1/4〜1/32）、縦軸（Y）でミックス量を操作します。</p>
+            </article>
+          </div>
+
+          <div class="note note-info">
+            <strong>利用できないタイミング</strong>
+            <p>
+              マイク録音中および手動 SLICE 編集中は <span class="control-label">FX</span> ボタンが無効になります。録音や SLICE を終えてから使用してください。Performance FX は無料プランでも利用できます。
+            </p>
+          </div>
+
+          <h3>保存・元に戻す・演奏ロック</h3>
+          <p>
+            ヘッダーの <span class="control-label">FX</span> ボタンの隣にある保存マークから、現在の保存状態の確認、<strong>今すぐ保存</strong>、<strong>元に戻す（Undo）</strong>、<strong>やり直す（Redo）</strong>、および<strong>演奏ロック</strong>を実行できます。
+          </p>
+          <p class="small-note">
+            演奏ロック中はパッドと <span class="control-label">PLAY</span>／<span class="control-label">STOP</span> だけが操作可能になり、ライブ中の誤操作を防ぎます。解除するときは画面下部のロック解除ボタンを1秒間長押ししてください。
+          </p>
+        </section>
+
+        <section id="project" class="manual-section">
+          <div class="section-heading">
+            <p class="section-number">07</p>
             <div>
               <p class="eyebrow">PROJECTモード</p>
               <h2>
@@ -1003,7 +1059,7 @@
                 <span>2</span>
                 <div>
                   <strong>管理ボタン</strong>
-                  <p>NEW、EXP SEQ、EXP WAVを使用します。COPYとDELETEはプロジェクト行の「…」から開きます。</p>
+                  <p><span class="control-label">NEW</span>、<span class="control-label">LIST</span>、<span class="control-label">RENAME</span>、<span class="control-label">EXP SEQ</span>、<span class="control-label">EXP WAV</span> を使用します。COPY と DELETE はプロジェクト行の「…」から開き、バックアップ保存・復元・欠落音源の再リンク・複数デモ選択は <span class="control-label">LIST</span> から操作します。</p>
                 </div>
               </li>
               <li>
@@ -1035,6 +1091,10 @@
               <p>空のプロジェクトを作成します。</p>
             </div>
             <div>
+              <span class="control-label">LIST</span>
+              <p>最近開いた作品の一覧、複数スタイルのデモ選択、バックアップ（<code>.tetra</code>）からの復元、欠落音源のパッド別再リンクを行えます。</p>
+            </div>
+            <div>
               <span class="control-label">COPY</span>
               <p>現在のプロジェクトを複製します。編集前の控えにも使えます。</p>
             </div>
@@ -1043,8 +1103,12 @@
               <p>選択したプロジェクトを削除します。</p>
             </div>
             <div>
-              <span class="control-label">EXPORT WAV</span>
-              <p>現在のシーケンスをWAVファイルとして書き出します。</p>
+              <span class="control-label">EXP SEQ</span>
+              <p>現在のシーケンスを回数・エフェクト有無・予想時間と容量を確認したうえでWAV書き出しします。</p>
+            </div>
+            <div>
+              <span class="control-label">EXP WAV</span>
+              <p>各パッドのサンプルを個別のWAVファイルとして書き出します。一部失敗時は再試行または成功分のみ共有できます。</p>
             </div>
           </div>
           <div class="note note-warning">
@@ -1075,7 +1139,7 @@
 
         <section id="settings" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">07</p>
+            <p class="section-number">08</p>
             <div>
               <p class="eyebrow">設定</p>
               <h2>設定モード</h2>
@@ -1147,6 +1211,7 @@
                 <li>ライト／ダーク／システム連動</li>
                 <li>iPhoneの表示方式</li>
                 <li>設定・ヘルプの日本語／英語</li>
+                <li>「裏面を表示」で裏面を開きます。上部にTXTロゴがある場合は、ロゴを1秒間長押ししても開けます。右下の矢印をタップすると前面に戻ります。</li>
               </ul>
             </article>
             <article>
@@ -1170,7 +1235,6 @@
                 <li>SEQUENCEモードでパッドを鳴らさない</li>
                 <li>SEQ RECカウントイン</li>
                 <li>メトロノーム音色（クリック、ビープ、リム）と音量（0〜200%）</li>
-                <li>裏面の開き方</li>
               </ul>
               <p>
                 演奏モードは、パッドを押した時の発音処理を優先し、演奏中のパッド押下ハプティクス、通常の再生バー更新、パッド波形サムネイル、録音・編集状態更新を抑え、iPhone・iPadともLCDには静的なLIVE MODEだけを表示します。録音、SLICE、読み込み、トリム、書き出しなどの処理中は演奏モードへ切り替えられません。音声出力は常に低レイテンシ設定で動作します。
@@ -1198,7 +1262,7 @@
 
         <section id="midi-settings" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">08</p>
+            <p class="section-number">09</p>
             <div>
               <p class="eyebrow">MIDI設定</p>
               <h2>MIDI設定<br />外部コントローラーを割り当てる</h2>
@@ -1281,7 +1345,7 @@
 
         <section id="plans" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">09</p>
+            <p class="section-number">10</p>
             <div>
               <p class="eyebrow">プラン比較</p>
               <h2>無料プランと<br />プレミアムプランの比較</h2>
@@ -1336,7 +1400,7 @@
                 <tr>
                   <th>iPad背景スキン</th>
                   <td>標準のみ</td>
-                  <td>追加スキンを選択可能</td>
+                  <td>Camo、Red、Dark、White、Vintage、Metal、Yellowを選択可能</td>
                 </tr>
                 <tr>
                   <th>WAV書き出し</th>
@@ -1371,7 +1435,7 @@
         -->
         <section id="faq" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">10</p>
+            <p class="section-number">11</p>
             <div>
               <p class="eyebrow">よくある質問</p>
               <h2>FAQ</h2>
@@ -1413,8 +1477,19 @@
             <details>
               <summary>プロジェクトの波形が見つかりません</summary>
               <p>
-                対象パッドを選び、<span class="control-label">LOAD SAMPLE</span
-                >から音声を読み込み直します。
+                対象プロジェクトを開いた状態で <span class="control-label">PROJECT</span> → <span class="control-label">LIST</span> の再リンクからパッドごとに元の音声を選び直すか、対象パッドを選んで <span class="control-label">LOAD SAMPLE</span> から読み込み直します。
+              </p>
+            </details>
+            <details>
+              <summary>SAMPLEモードでもFXを使えますか？</summary>
+              <p>
+                はい。ヘッダーのプロジェクト名右にある反転色四角の <span class="control-label">FX</span> ボタンから、SAMPLE・SEQUENCE・PROJECT のいずれのモードでも Performance FX（FILTER／BITCRUSH／REVERSE）を開いてリアルタイムに掛けられます。
+              </p>
+            </details>
+            <details>
+              <summary>演奏ロックを解除できません</summary>
+              <p>
+                画面下部の「長押しでロック解除」ボタンを1秒間長押しすると解除されます（通常のタップでは誤操作防止のため解除されません）。
               </p>
             </details>
             <details>
@@ -1445,11 +1520,11 @@
         <!--
           09 利用規約・プライバシーポリシー:
           法務リンクとアプリ内About画面の説明です。
-          リンク先の ../terms.html と ../privacy.html を変える場合は、LPやアプリ内Aboutのリンクも確認してください。
+          リンク先の ../terms.html と ../privacy.html を変える場合は、アプリ内Aboutのリンクも確認してください。
         -->
         <section id="legal" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">11</p>
+            <p class="section-number">12</p>
             <div>
               <p class="eyebrow">規約とプライバシー</p>
               <h2>利用規約・<br />プライバシー<wbr />ポリシー</h2>
@@ -1534,7 +1609,7 @@
         -->
         <section id="specs" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">12</p>
+            <p class="section-number">13</p>
             <div>
               <p class="eyebrow">データ仕様</p>
               <h2>データ仕様一覧</h2>
@@ -1621,7 +1696,7 @@
         -->
         <section id="errors" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">13</p>
+            <p class="section-number">14</p>
             <div>
               <p class="eyebrow">エラー</p>
               <h2>エラーメッセージ一覧</h2>
@@ -1733,14 +1808,14 @@
       </main>
     </div>
 
-    <!-- フッター: 関連リンクは DOCS/LP、privacy.html、terms.html の存在と合わせてください。 -->
+    <!-- フッター: 関連リンクは privacy.html、terms.html の存在と合わせてください。 -->
     <footer class="site-footer">
       <div>
         <strong>TXT sampler</strong>
         <span>オンラインマニュアル</span>
       </div>
       <nav aria-label="関連リンク">
-        <a href="../LP/">製品ページ</a>
+        <a href="mailto:kinggranolatinylab@gmail.com">メールサポート</a>
         <a href="../ios/CHANGELOG.html">更新履歴</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSeWn8gLNVPTiGuGcsANbF5X1T1VyQ_L0vFktQCWHsutlGZswg/viewform?usp=publish-editor">サポート</a>
         <a href="../privacy.html">プライバシー</a>
