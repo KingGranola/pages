@@ -9,7 +9,7 @@
       content="The official TXT sampler online manual covering the screen layout, SAMPLE, SEQUENCE, PROJECT, settings, plan limits, FAQ, legal links, and data specifications."
     />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" href="../../LP/assets/tetra_logo.png" />
+    <link rel="icon" href="../assets/tetra_logo.png" />
     <link rel="stylesheet" href="../styles.css?v=20260728" />
   </head>
   <body>
@@ -61,6 +61,7 @@
           <li><a href="#sample">SAMPLE mode</a></li>
           <li><a href="#slice">SLICE</a></li>
           <li><a href="#sequence">SEQUENCE mode</a></li>
+          <li><a href="#fx">Performance FX</a></li>
           <li><a href="#project">PROJECT mode</a></li>
           <li><a href="#settings">Settings</a></li>
           <li><a href="#midi-settings">MIDI Settings</a></li>
@@ -81,7 +82,7 @@
               <p class="cover-model">TXT sampler / TT-404</p>
               <h1 id="manual-title">User Manual</h1>
             </div>
-            <p class="cover-version">Version 1.5.1 / Updated 2026-08-11</p>
+            <p class="cover-version">Version 2.0 / Updated 2026-12-20</p>
           </div>
 
           <figure class="cover-art">
@@ -198,7 +199,7 @@
               <figcaption>The iPad layout keeps the main production controls on one screen.</figcaption>
             </figure>
             <ol class="callout-list">
-              <li><span>1</span><div><strong>Project display</strong><p>Shows the current project name, help, and settings access. Help lets you choose the online manual or support form.</p></div></li>
+              <li><span>1</span><div><strong>Project display &amp; header controls</strong><p>Shows the current project name, the inverted-square <span class="control-label">FX</span> button on the right (Performance FX toggle), the save indicator menu (save status, Save Now, Undo/Redo, Performance Lock), Help (Quick Guide, Online Manual, Support Form), and Settings.</p></div></li>
               <li><span>2</span><div><strong>LCD and waveform area</strong><p>Shows waveform, sequence, project information, and mode-specific buttons.</p></div></li>
               <li><span>3</span><div><strong>Tone and playback controls</strong><p>Use knobs and switches to shape the selected pad.</p></div></li>
               <li><span>4</span><div><strong>16 pads</strong><p>Select and play samples. The free plan can use the upper 8 pads in Bank A.</p></div></li>
@@ -234,7 +235,7 @@
               <li><span>3</span><div><strong>Pads</strong><p>Select and play samples on a 4 x 4 pad grid.</p></div></li>
               <li><span>4</span><div><strong>KNOBS tab</strong><p>Adjust pitch and filters in SAMPLE mode. In SEQUENCE mode, it controls effects.</p></div></li>
               <li><span>5</span><div><strong>PAD OPTIONS tab</strong><p>Control roll, loop playback, reverse playback, and related pad behavior.</p></div></li>
-              <li><span>6</span><div><strong>TRANSPORT tab</strong><p>Open playback and stop controls from the bottom of the screen.</p></div></li>
+              <li><span>6</span><div><strong>Bottom transport &amp; drawer bar</strong><p>Use the always-visible bottom bar for <span class="control-label">PLAY</span>/<span class="control-label">STOP</span>, <span class="control-label">TRANSPORT</span> (BPM and recording), <span class="control-label">CTRL</span> (knobs), and <span class="control-label">PAD</span> (pad options). You can also open Performance FX, Undo/Redo, and Performance Lock from the top header.</p></div></li>
             </ol>
           </div>
 
@@ -429,7 +430,7 @@
           </ol>
 
           <h3>SEQ REC and Sequence</h3>
-          <p>Turn on <span class="control-label">SEQ REC</span> to move to SEQUENCE mode, then start playback to record pad performance into the 16th-note grid after a 1-bar count-in. On-screen pad input records at the highest Velocity level.</p>
+          <p>Turn on <span class="control-label">SEQ REC</span> to move to SEQUENCE mode, then start playback to record pad performance into the 16th-note grid after a 1-bar count-in. A pad hit at the end of the count-in is recorded on the first step of the next bar. On-screen pad input records at the highest Velocity level.</p>
           <p>The SEQUENCE LCD always uses the sequence view. One dynamic <span class="control-label">&lt;PREV</span>/<span class="control-label">NEXT&gt;</span> button moves the visible bar. The <span class="control-label">SEQ</span> button in the sequence's upper-left PAD header opens a large SEQUENCE window for editing the same note on/off states. On iPad, the large SEQUENCE view shows all 16 pads without vertical scrolling.</p>
           <p class="small-note">The current SEQ REC records to 16th-note steps. Quantize-off timing offsets, Velocity editing in the sequence, and note-length editing are not supported yet.</p>
 
@@ -476,9 +477,46 @@
           <p class="small-note">IMPORT JSON overwrites the sequence for the currently selected BANK and SAMPLE parameters. Audio files and other BANK sequences are not included.</p>
         </section>
 
-        <section id="project" class="manual-section">
+        <section id="fx" class="manual-section">
           <div class="section-heading">
             <p class="section-number">06</p>
+            <div>
+              <p class="eyebrow">Performance FX</p>
+              <h2>Performance FX<br />Real-time effects in any mode</h2>
+            </div>
+          </div>
+
+          <p>
+            Tap the inverted-square <span class="control-label">FX</span> button to the right of the project name in the header to open a real-time XY pad in the LCD from <strong>SAMPLE, SEQUENCE, or PROJECT mode</strong>. You can keep playing pads or running the sequencer while sweeping effects live.
+          </p>
+
+          <h3>Open and close FX</h3>
+          <ol class="compact-steps">
+            <li>Tap the <span class="control-label">FX</span> button next to the project name (while open, the button switches to an outlined style).</li>
+            <li>Choose <span class="control-label">FILTER</span>, <span class="control-label">BITCRUSH</span>, or <span class="control-label">REVERSE</span> from the bottom LCD menu.</li>
+            <li>Touch and drag on the XY pad to apply the effect in real time. Release to smoothly return to the dry sound.</li>
+            <li>Close FX by tapping <span class="control-label">BACK</span>, tapping <span class="control-label">FX</span> again, or pressing any mode button (SAMPLE, SEQUENCE, or PROJECT).</li>
+          </ol>
+
+          <div class="card-grid card-grid-three">
+            <article class="feature-card"><span class="card-kicker">FILTER</span><h4>Filter</h4><p>X axis sweeps cutoff frequency (LOW–HIGH); Y axis controls resonance.</p></article>
+            <article class="feature-card"><span class="card-kicker">BITCRUSH</span><h4>Bitcrush</h4><p>X axis adjusts bit/sample-rate reduction (CLEAN–CRUSH); Y axis adjusts effect mix.</p></article>
+            <article class="feature-card"><span class="card-kicker">REVERSE</span><h4>Reverse Repeat</h4><p>X axis selects tempo-synced repeat division (1/4–1/32); Y axis adjusts effect mix.</p></article>
+          </div>
+
+          <div class="note note-info">
+            <strong>When FX is unavailable</strong>
+            <p>The <span class="control-label">FX</span> button is disabled while recording from the microphone or while manual SLICE is active. Performance FX is available on both the Free and Premium plans.</p>
+          </div>
+
+          <h3>Save indicator, Undo/Redo, and Performance Lock</h3>
+          <p>Tap the save indicator beside the <span class="control-label">FX</span> button in the header to check save status, run <strong>Save Now</strong>, <strong>Undo</strong>, <strong>Redo</strong>, or enable <strong>Performance Lock</strong>.</p>
+          <p class="small-note">In Performance Lock, only the pads and <span class="control-label">PLAY</span>/<span class="control-label">STOP</span> remain active to prevent accidental edits on stage. Long-press the unlock bar at the bottom for 1 second to unlock.</p>
+        </section>
+
+        <section id="project" class="manual-section">
+          <div class="section-heading">
+            <p class="section-number">07</p>
             <div>
               <p class="eyebrow">PROJECT mode</p>
               <h2>PROJECT mode<br />Save and export audio</h2>
@@ -498,7 +536,7 @@
             </figure>
             <ol class="callout-list">
               <li><span>1</span><div><strong>Project information</strong><p>Shows sample count, missing files, and data size.</p></div></li>
-              <li><span>2</span><div><strong>Management buttons</strong><p>Use NEW, EXP SEQ, and EXP WAV. Open COPY and DELETE from the project row’s “…” menu.</p></div></li>
+              <li><span>2</span><div><strong>Management buttons</strong><p>Use <span class="control-label">NEW</span>, <span class="control-label">LIST</span>, <span class="control-label">RENAME</span>, <span class="control-label">EXP SEQ</span>, and <span class="control-label">EXP WAV</span>. Open COPY and DELETE from the project row’s “…” menu, and use <span class="control-label">LIST</span> for recent projects, demo styles, backup restore, and per-pad sample relinking.</p></div></li>
               <li><span>3</span><div><strong>Pads</strong><p>Pressing a pad in PROJECT moves to SAMPLE and plays that sound.</p></div></li>
               <li><span>4</span><div><strong>TRANSPORT</strong><p>Play or stop the saved pattern.</p></div></li>
             </ol>
@@ -508,9 +546,11 @@
           <p>A project stores samples, pad settings, sequences, BPM, and related work data.</p>
           <div class="action-list">
             <div><span class="control-label">NEW</span><p>Create an empty project.</p></div>
+            <div><span class="control-label">LIST</span><p>Open recent projects, choose from multiple demo styles, restore a <code>.tetra</code> backup, or relink missing samples pad by pad.</p></div>
             <div><span class="control-label">COPY</span><p>Duplicate the current project. Use it as a backup before editing.</p></div>
             <div><span class="control-label">DELETE</span><p>Delete the selected project.</p></div>
-            <div><span class="control-label">EXPORT WAV</span><p>Export the current sequence as a WAV file.</p></div>
+            <div><span class="control-label">EXP SEQ</span><p>Export the current sequence as a WAV file after checking loop count, effects, duration, and estimated size.</p></div>
+            <div><span class="control-label">EXP WAV</span><p>Export each pad's sample individually as WAV files, with retry or partial sharing if any pad fails.</p></div>
           </div>
           <div class="note note-warning">
             <strong>DELETE cannot be undone</strong>
@@ -533,7 +573,7 @@
 
         <section id="settings" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">07</p>
+            <p class="section-number">08</p>
             <div>
               <p class="eyebrow">Settings</p>
               <h2>Settings</h2>
@@ -558,16 +598,16 @@
           </div>
 
           <div class="settings-list">
-            <article><h3>Display Settings</h3><ul><li>Status bar visibility</li><li>Light, Dark, or System appearance</li><li>iPhone display mode</li><li>Japanese or English settings and help</li></ul></article>
-            <article><h3>Pad Settings</h3><ul><li>Waveform display on pads</li><li>Waveform opacity</li><li>Pad names and colors; name fields use the ASCII keyboard</li><li>Select multiple pads in the same bank and change their color together</li><li>Long-press drag pad swapping with Premium</li><li>Overwrite existing samples with SLICE (off by default, with confirmation on SLICE IT)</li></ul></article>
-            <article><h3>Performance Settings</h3><ul><li>Performance Mode (prioritize triggering)</li><li>Keep screen awake</li><li>Background Playback</li><li>Haptic feedback</li><li>Silence pads in SEQUENCE mode</li><li>SEQ REC count-in</li><li>Metronome tone (Click, Beep, Rim) and volume (0-200%)</li><li>Rear panel opening behavior</li></ul><p>Performance Mode prioritizes pad triggering, suppresses pad-tap haptics, normal playhead updates, pad waveform thumbnails, recording updates, and editing-state updates, and shows only the static LIVE MODE label on the LCD on both iPhone and iPad while performing. Performance Mode cannot be turned on while recording, SLICE, loading, trimming, or export processing is in progress. Audio output always uses the low-latency configuration.</p><p>Turn on Background Playback to keep playback running while the screen is locked, the Home Screen is visible, or another app is visible. Playback stops if you explicitly quit the app from the App Switcher. It is off by default.</p><p>Bluetooth headphones and wireless audio devices can add hardware latency. Use the built-in speaker or wired output when performing.</p></article>
+            <article><h3>Display Settings</h3><ul><li>Status bar visibility</li><li>Light, Dark, or System appearance</li><li>iPhone display mode</li><li>Japanese or English settings and help</li><li>Tap Show Rear Panel. If the TXT logo appears at the top, you can also press and hold it for one second. Tap the bottom-right arrow to return to the front.</li></ul></article>
+            <article><h3>Pad Settings</h3><ul><li>Waveform display on pads</li><li>Waveform opacity</li><li>Pad names and colors; name fields use the ASCII keyboard</li><li>Tap Select Pads first, then choose one or more pads in the same bank, using color rather than enlargement as the selection state, and change their color together</li><li>Long-press drag pad swapping with Premium, shown with the hint “Long-press and drag to swap pad positions.”</li><li>Overwrite existing samples with SLICE (off by default, with confirmation on SLICE IT)</li></ul></article>
+            <article><h3>Performance Settings</h3><ul><li>Performance Mode (prioritize triggering)</li><li>Keep screen awake</li><li>Background Playback</li><li>Haptic feedback</li><li>Silence pads in SEQUENCE mode</li><li>SEQ REC count-in</li><li>Metronome tone (Click, Beep, Rim) and volume (0-200%)</li></ul><p>Performance Mode prioritizes pad triggering, suppresses pad-tap haptics, normal playhead updates, pad waveform thumbnails, recording updates, and editing-state updates, and shows only the static LIVE MODE label on the LCD on both iPhone and iPad while performing. Performance Mode cannot be turned on while recording, SLICE, loading, trimming, or export processing is in progress. Audio output always uses the low-latency configuration.</p><p>Turn on Background Playback to keep playback running while the screen is locked, the Home Screen is visible, or another app is visible. Playback stops if you explicitly quit the app from the App Switcher. It is off by default.</p><p><span class="control-label">METRO</span> turns the metronome on or off during normal playback. In Metronome settings, choose Click, Beep, or Rim and set the volume from 0–200%. The App previews the current setting when you select a tone, finish adjusting the volume slider, or tap Preview. SEQ REC count-in uses the same tone and volume.</p><p>Bluetooth headphones and wireless audio devices can add hardware latency. Use the built-in speaker or wired output when performing.</p></article>
             <article><h3>About</h3><ul><li>Premium plan and restore purchases</li><li>App version and build</li><li>Terms, EULA, and privacy policy</li></ul></article>
           </div>
         </section>
 
         <section id="midi-settings" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">08</p>
+            <p class="section-number">09</p>
             <div>
               <p class="eyebrow">MIDI Settings</p>
               <h2>MIDI Settings<br />Assign external controls</h2>
@@ -624,7 +664,7 @@
 
         <section id="plans" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">09</p>
+            <p class="section-number">10</p>
             <div>
               <p class="eyebrow">Plan comparison</p>
               <h2>Free plan and<br />Premium plan</h2>
@@ -641,7 +681,7 @@
                 <tr><th>File import</th><td>Up to 10 seconds</td><td>Up to 60 seconds</td></tr>
                 <tr><th>Microphone recording</th><td>Up to 10 seconds</td><td>Up to 30 seconds</td></tr>
                 <tr><th>Pad appearance</th><td>Not editable</td><td>Individual or batch color changes and long-press drag swapping</td></tr>
-                <tr><th>iPad background skins</th><td>Standard only</td><td>Additional skins selectable</td></tr>
+                <tr><th>iPad background skins</th><td>Standard only</td><td>Camo, Red, Dark, White, Vintage, Metal, and Yellow selectable</td></tr>
                 <tr><th>WAV export</th><td>Not available</td><td>Available</td></tr>
                 <tr><th>MIDI control</th><td>Not available</td><td>MIDI Learn and external control</td></tr>
               </tbody>
@@ -656,7 +696,7 @@
 
         <section id="faq" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">10</p>
+            <p class="section-number">11</p>
             <div>
               <p class="eyebrow">FAQ</p>
               <h2>FAQ</h2>
@@ -675,7 +715,9 @@
             </details>
             <details><summary>I cannot import a sample</summary><p>Select the destination pad first, then tap <span class="control-label">LOAD SAMPLE</span>. Check that the file length is within the plan limit.</p></details>
             <details><summary>I cannot record with the microphone</summary><p>Allow microphone access for TXT sampler in iOS Settings. Then choose the destination pad and tap <span class="control-label">REC</span>. If the pad already has a sound, choose “Record” in the confirmation to start recording.</p></details>
-            <details><summary>A project waveform is missing</summary><p>Select the target pad and load the audio again from <span class="control-label">LOAD SAMPLE</span>.</p></details>
+            <details><summary>A project waveform is missing</summary><p>Open the project and relink missing samples pad by pad from <span class="control-label">PROJECT</span> &gt; <span class="control-label">LIST</span>, or select the pad and load the audio again with <span class="control-label">LOAD SAMPLE</span>.</p></details>
+            <details><summary>Can I use FX in SAMPLE mode?</summary><p>Yes. Tap the inverted-square <span class="control-label">FX</span> button next to the project name in the header to open Performance FX (FILTER, BITCRUSH, REVERSE) from SAMPLE, SEQUENCE, or PROJECT mode.</p></details>
+            <details><summary>How do I exit Performance Lock?</summary><p>Press and hold the unlock bar at the bottom of the screen for 1 second. A quick tap will not unlock it to prevent accidental touches during performance.</p></details>
             <details><summary>Purchased features are unavailable</summary><p>Connect to the network and run Settings &gt; About &gt; Restore Purchases. Make sure you are using the same Apple Account used for purchase.</p></details>
             <details><summary>The screen locks automatically</summary><p>Turn on “Keep screen awake” in Settings &gt; Performance Settings. To keep playback running while the screen is locked, also turn on “Background Playback.”</p></details>
             <details><summary>I want to reset the app</summary><p>Use <span class="control-label">FACTORY RESET</span> on the rear panel. This deletes all projects, samples, sequences, and app settings, then recreates DEMO PROJECT 001. This action cannot be undone.</p></details>
@@ -684,7 +726,7 @@
 
         <section id="legal" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">11</p>
+            <p class="section-number">12</p>
             <div>
               <p class="eyebrow">Terms and privacy</p>
               <h2>Terms and<br />Privacy Policy</h2>
@@ -722,7 +764,7 @@
 
         <section id="specs" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">12</p>
+            <p class="section-number">13</p>
             <div>
               <p class="eyebrow">Data specs</p>
               <h2>Data specifications</h2>
@@ -793,7 +835,7 @@
 
         <section id="errors" class="manual-section">
           <div class="section-heading">
-            <p class="section-number">13</p>
+            <p class="section-number">14</p>
             <div>
               <p class="eyebrow">Errors</p>
               <h2>Error Message List</h2>
@@ -899,7 +941,6 @@
         <span>Online Manual</span>
       </div>
       <nav aria-label="Related links">
-        <a href="../../LP/">Product page</a>
         <a href="../../ios/CHANGELOG.html">Release history</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSeWn8gLNVPTiGuGcsANbF5X1T1VyQ_L0vFktQCWHsutlGZswg/viewform?usp=publish-editor">Support</a>
         <a href="../../privacy.html">Privacy</a>
