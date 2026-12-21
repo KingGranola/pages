@@ -32,6 +32,22 @@
         border-radius: 12px;
         padding: 32px;
       }
+      .lang-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+        margin: 0 0 28px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--line);
+        font-size: 14px;
+      }
+      .lang-nav a {
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .lang-nav a:hover {
+        text-decoration: underline;
+      }
       h1 {
         margin: 0 0 8px;
         font-size: 28px;
@@ -60,41 +76,51 @@
   <body>
     <main>
       <article>
-        <h1>プライバシーポリシー</h1>
-        <p class="meta">最終更新: 2026年12月20日 / 対象: TXT sampler Version 2.0</p>
+        <nav class="lang-nav" aria-label="Language">
+          <a href="#ja">日本語</a>
+          <a href="#en">English</a>
+          <a href="#es">Español</a>
+          <a href="#de">Deutsch</a>
+          <a href="#fr">Français</a>
+        </nav>
 
-        <p>TXT sampler（以下、「本アプリ」といいます）は、ユーザーのプライバシーを尊重し、アプリ内で扱うデータを以下の方針で管理します。</p>
+        <section id="ja" lang="ja">
+          <h1>プライバシーポリシー</h1>
+          <p class="meta">最終更新: 2026年12月21日 / 対象: TXT sampler Version 2.1</p>
 
-        <h2>1. 収集する情報</h2>
-        <p>現行の本アプリは、開発者サーバーへユーザーの個人情報、利用状況、録音音声、読み込みサンプル、プロジェクトデータを送信しません。</p>
+          <p>TXT sampler（以下、「本アプリ」といいます）は、ユーザーのプライバシーを尊重し、アプリ内で扱うデータを以下の方針で管理します。</p>
 
-        <h2>2. 音声データとプロジェクトデータ</h2>
-        <p>ユーザーが録音または読み込んだ音声ファイル、パッド設定、シーケンス、プロジェクトデータは、端末内のアプリ領域に保存されます。これらのデータはユーザーの操作なしに外部へ送信されません。</p>
+          <h2>1. 収集する情報</h2>
+          <p>現行の本アプリは、開発者サーバーへユーザーの個人情報、利用状況、録音音声、読み込みサンプル、プロジェクトデータを送信しません。</p>
 
-        <h2>3. マイクの利用</h2>
-        <p>本アプリは、サンプル録音機能のためにマイクを使用します。マイクから取得した音声は録音機能にのみ使用し、開発者サーバーへ送信しません。</p>
+          <h2>2. 音声データとプロジェクトデータ</h2>
+          <p>ユーザーが録音または読み込んだ音声ファイル、パッド設定、シーケンス、プロジェクトデータは、端末内のアプリ領域に保存されます。これらのデータはユーザーの操作なしに外部へ送信されません。</p>
 
-        <h2>4. 端末内設定</h2>
-        <p>本アプリは、画面表示、表示モード、SEQUENCEモード時のパッド発音、画面常時点灯、バックグラウンド再生、パッド外観、MIDI割り当てなどの設定を端末内に保存します。MIDI機器名と受信信号は端末内での表示・操作にのみ使用し、開発者サーバーへ送信または診断ログとして保存しません。</p>
+          <h2>3. マイクの利用</h2>
+          <p>本アプリは、サンプル録音機能のためにマイクを使用します。マイクから取得した音声は録音機能にのみ使用し、開発者サーバーへ送信しません。</p>
 
-        <h2>5. 共有・書き出し</h2>
-        <p>ユーザーがプロジェクトや音声を書き出す場合、共有先や保存先はユーザーが選択します。現行の設定画面には診断ログを書き出す機能はありません。</p>
+          <h2>4. 端末内設定</h2>
+          <p>本アプリは、画面表示、表示モード、SEQUENCEモード時のパッド発音、画面常時点灯、バックグラウンド再生、パッド外観、MIDI割り当てなどの設定を端末内に保存します。MIDI機器名と受信信号は端末内での表示・操作にのみ使用し、開発者サーバーへ送信または診断ログとして保存しません。</p>
 
-        <h2>6. 課金（プレミアムプラン）について</h2>
-        <p>本アプリはプレミアムプランの販売・復元のためにAppleのStoreKitを使用します。購入手続きや決済履歴などの情報はすべてAppleによって管理されます。開発者は、本アプリ内で発生した購入処理におけるレシートの検証等のみを行い、ユーザー個人を特定できる決済情報を収集・保持することはありません。</p>
+          <h2>5. 共有・書き出し</h2>
+          <p>ユーザーがプロジェクトや音声を書き出す場合、共有先や保存先はユーザーが選択します。現行の設定画面には診断ログを書き出す機能はありません。</p>
 
-        <h2>7. 外部サービス</h2>
-        <p>現行の本アプリは、アカウント作成、広告トラッキング、外部解析SDK、クラウド同期を使用しません。</p>
+          <h2>6. 課金（プレミアムプラン）について</h2>
+          <p>本アプリはプレミアムプランの販売・復元のためにAppleのStoreKitを使用します。購入手続きや決済履歴などの情報はすべてAppleによって管理されます。開発者は、本アプリ内で発生した購入処理におけるレシートの検証等のみを行い、ユーザー個人を特定できる決済情報を収集・保持することはありません。</p>
 
-        <h2>8. ポリシーの変更</h2>
-        <p>本アプリの機能追加により、データの保存、共有、送信、外部サービス連携の内容が変わる場合は、このプライバシーポリシー、App Storeのプライバシー表示、アプリ内説明を更新します。</p>
+          <h2>7. 外部サービス</h2>
+          <p>現行の本アプリは、アカウント作成、広告トラッキング、外部解析SDK、クラウド同期を使用しません。</p>
 
-        <h2>9. 関連リンク</h2>
-        <p><a href="./terms.html">利用規約</a></p>
+          <h2>8. ポリシーの変更</h2>
+          <p>本アプリの機能追加により、データの保存、共有、送信、外部サービス連携の内容が変わる場合は、このプライバシーポリシー、App Storeのプライバシー表示、アプリ内説明を更新します。</p>
 
-        <section class="translated" lang="en">
+          <h2>9. 関連リンク</h2>
+          <p><a href="./terms.html#ja">利用規約</a></p>
+        </section>
+
+        <section id="en" class="translated" lang="en">
           <h1>Privacy Policy</h1>
-          <p class="meta">Last updated: December 20, 2026 / Applies to: TXT sampler Version 2.0</p>
+          <p class="meta">Last updated: December 21, 2026 / Applies to: TXT sampler Version 2.1</p>
 
           <p>TXT sampler (the "App") respects user privacy and manages data handled within the App according to the following policy.</p>
 
@@ -123,7 +149,109 @@
           <p>If future App features change how data is stored, shared, sent, or connected to external services, this Privacy Policy, the App Store privacy information, and in-app explanations will be updated.</p>
 
           <h2>9. Related Link</h2>
-          <p><a href="./terms.html">Terms of Use</a></p>
+          <p><a href="./terms.html#en">Terms of Use</a></p>
+        </section>
+
+        <section id="es" class="translated" lang="es">
+          <h1>Política de privacidad</h1>
+          <p class="meta">Última actualización: 21 de diciembre de 2026 / Aplicable a: TXT sampler Version 2.1</p>
+
+          <p>TXT sampler (la "App") respeta la privacidad de los usuarios y gestiona los datos tratados dentro de la App conforme a la siguiente política.</p>
+
+          <h2>1. Información que recopilamos</h2>
+          <p>La versión actual de la App no envía información personal, datos de uso, audio grabado, muestras importadas ni datos de proyectos de los usuarios al servidor del desarrollador.</p>
+
+          <h2>2. Datos de audio y proyectos</h2>
+          <p>Los archivos de audio grabados o importados por los usuarios, los ajustes de pads, las secuencias y los datos de proyectos se guardan en el área de la App dentro del dispositivo. Estos datos no se envían fuera del dispositivo sin la acción del usuario.</p>
+
+          <h2>3. Uso del micrófono</h2>
+          <p>La App utiliza el micrófono para la función de grabación de muestras. El audio captado por el micrófono se utiliza únicamente para grabar y no se envía al servidor del desarrollador.</p>
+
+          <h2>4. Ajustes en el dispositivo</h2>
+          <p>La App guarda en el dispositivo ajustes como la visualización de pantalla, el modo de visualización, el comportamiento de los pads en modo SEQUENCE, mantener la pantalla encendida, la reproducción en segundo plano, la apariencia de los pads y las asignaciones MIDI. Los nombres de dispositivos MIDI y las señales recibidas se utilizan únicamente para visualización y control en el dispositivo, y no se envían al servidor del desarrollador ni se guardan en registros de diagnóstico.</p>
+
+          <h2>5. Compartir y exportar</h2>
+          <p>Cuando los usuarios exportan proyectos o audio, eligen el destino de uso compartido o guardado. La pantalla de ajustes actual no incluye ninguna función para exportar registros de diagnóstico.</p>
+
+          <h2>6. Compras (Plan Premium)</h2>
+          <p>La App utiliza StoreKit de Apple para vender y restaurar el Plan Premium. Los procesos de compra y el historial de pagos son gestionados por Apple. El desarrollador únicamente realiza operaciones como la verificación de recibos de compras efectuadas dentro de la App y no recopila ni conserva información de pago que pueda identificar a usuarios individuales.</p>
+
+          <h2>7. Servicios externos</h2>
+          <p>La versión actual de la App no utiliza creación de cuentas, seguimiento publicitario, SDK de análisis externos ni sincronización en la nube.</p>
+
+          <h2>8. Cambios en esta política</h2>
+          <p>Si futuras funciones de la App modifican cómo se almacenan, comparten, envían o conectan los datos con servicios externos, se actualizarán esta Política de privacidad, la información de privacidad en App Store y las explicaciones dentro de la App.</p>
+
+          <h2>9. Enlace relacionado</h2>
+          <p><a href="./terms.html#es">Términos de uso</a></p>
+        </section>
+
+        <section id="de" class="translated" lang="de">
+          <h1>Datenschutzerklärung</h1>
+          <p class="meta">Letzte Aktualisierung: 21. Dezember 2026 / Gültig für: TXT sampler Version 2.1</p>
+
+          <p>TXT sampler (die „App“) respektiert die Privatsphäre der Nutzer und verwaltet die in der App verarbeiteten Daten gemäß der folgenden Richtlinie.</p>
+
+          <h2>1. Erhobene Informationen</h2>
+          <p>Die aktuelle Version der App übermittelt keine personenbezogenen Daten, Nutzungsdaten, aufgenommenen Audiodateien, importierten Samples oder Projektdaten an Server des Entwicklers.</p>
+
+          <h2>2. Audiodaten und Projektdaten</h2>
+          <p>Von Nutzern aufgenommene oder importierte Audiodateien, Pad-Einstellungen, Sequenzen und Projektdaten werden im App-Bereich auf dem Gerät gespeichert. Diese Daten werden ohne Zutun des Nutzers nicht außerhalb des Geräts gesendet.</p>
+
+          <h2>3. Nutzung des Mikrofons</h2>
+          <p>Die App verwendet das Mikrofon für die Sample-Aufnahmefunktion. Über das Mikrofon erfasstes Audio wird ausschließlich für die Aufnahme verwendet und nicht an Server des Entwicklers gesendet.</p>
+
+          <h2>4. Geräteeinstellungen</h2>
+          <p>Die App speichert Einstellungen wie Bildschirmanzeige, Anzeigemodus, Pad-Wiedergabeverhalten im SEQUENCE-Modus, Bildschirm-Wachhalten, Hintergrundwiedergabe, Pad-Darstellung und MIDI-Zuweisungen lokal auf dem Gerät. MIDI-Gerätenamen und empfangene Signale werden ausschließlich zur lokalen Anzeige und Steuerung verwendet und weder an Server des Entwicklers gesendet noch in Diagnoseprotokollen gespeichert.</p>
+
+          <h2>5. Teilen und Exportieren</h2>
+          <p>Wenn Nutzer Projekte oder Audio exportieren, wählen sie selbst das Ziel zum Teilen oder Speichern. Die aktuellen Einstellungen enthalten keine Funktion zum Exportieren von Diagnoseprotokollen.</p>
+
+          <h2>6. Käufe (Premium-Plan)</h2>
+          <p>Die App nutzt Apples StoreKit für den Verkauf und die Wiederherstellung des Premium-Plans. Kaufvorgänge und Zahlungshistorie werden vollständig von Apple verwaltet. Der Entwickler führt lediglich Vorgänge wie die Belegprüfung für Käufe innerhalb der App durch und erhebt oder speichert keine Zahlungsinformationen, mit denen einzelne Nutzer identifiziert werden können.</p>
+
+          <h2>7. Externe Dienste</h2>
+          <p>Die aktuelle Version der App nutzt keine Kontoerstellung, kein Werbe-Tracking, keine externen Analyse-SDKs und keine Cloud-Synchronisierung.</p>
+
+          <h2>8. Änderungen dieser Richtlinie</h2>
+          <p>Wenn zukünftige Funktionen der App ändern, wie Daten gespeichert, geteilt, übertragen oder mit externen Diensten verbunden werden, werden diese Datenschutzerklärung, die Datenschutzangaben im App Store sowie die Hinweise in der App entsprechend aktualisiert.</p>
+
+          <h2>9. Weiterführender Link</h2>
+          <p><a href="./terms.html#de">Nutzungsbedingungen</a></p>
+        </section>
+
+        <section id="fr" class="translated" lang="fr">
+          <h1>Politique de confidentialité</h1>
+          <p class="meta">Dernière mise à jour : 21 décembre 2026 / Applicable à : TXT sampler Version 2.1</p>
+
+          <p>TXT sampler (l'« App ») respecte la vie privée des utilisateurs et gère les données traitées dans l'App conformément à la politique suivante.</p>
+
+          <h2>1. Informations collectées</h2>
+          <p>La version actuelle de l'App n'envoie aucune information personnelle, donnée d'utilisation, audio enregistré, sample importé ou donnée de projet vers les serveurs du développeur.</p>
+
+          <h2>2. Données audio et données de projet</h2>
+          <p>Les fichiers audio enregistrés ou importés par les utilisateurs, les réglages de pads, les séquences et les données de projet sont stockés localement dans l'espace de l'App sur l'appareil. Ces données ne sont jamais envoyées hors de l'appareil sans action de l'utilisateur.</p>
+
+          <h2>3. Utilisation du microphone</h2>
+          <p>L'App utilise le microphone pour la fonction d'enregistrement de samples. L'audio capté par le microphone sert uniquement à l'enregistrement et n'est pas envoyé au serveur du développeur.</p>
+
+          <h2>4. Réglages sur l'appareil</h2>
+          <p>L'App enregistre sur l'appareil des réglages tels que l'affichage, le mode d'affichage, le comportement des pads en mode SEQUENCE, le maintien de l'écran allumé, la lecture en arrière-plan, l'apparence des pads et les assignations MIDI. Les noms d'appareils MIDI et les signaux reçus servent uniquement à l'affichage et au contrôle local et ne sont ni envoyés au serveur du développeur ni enregistrés dans des journaux de diagnostic.</p>
+
+          <h2>5. Partage et exportation</h2>
+          <p>Lorsque les utilisateurs exportent des projets ou de l'audio, ils choisissent eux-mêmes la destination de partage ou d'enregistrement. L'écran de réglages actuel ne comporte aucune fonction d'exportation de journaux de diagnostic.</p>
+
+          <h2>6. Achats (Offre Premium)</h2>
+          <p>L'App utilise StoreKit d'Apple pour la vente et la restauration de l'Offre Premium. Les procédures d'achat et l'historique de paiement sont gérés par Apple. Le développeur effectue uniquement la vérification des reçus d'achat dans l'App et ne collecte ni ne conserve aucune information de paiement permettant d'identifier personnellement un utilisateur.</p>
+
+          <h2>7. Services externes</h2>
+          <p>La version actuelle de l'App n'utilise ni création de compte, ni suivi publicitaire, ni SDK d'analyse externe, ni synchronisation cloud.</p>
+
+          <h2>8. Modifications de cette politique</h2>
+          <p>Si de futures fonctionnalités de l'App modifient la façon dont les données sont stockées, partagées, transmises ou connectées à des services externes, cette Politique de confidentialité, les informations de confidentialité sur l'App Store et les explications dans l'App seront mises à jour.</p>
+
+          <h2>9. Lien associé</h2>
+          <p><a href="./terms.html#fr">Conditions d'utilisation</a></p>
         </section>
       </article>
     </main>

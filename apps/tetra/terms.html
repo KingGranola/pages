@@ -32,6 +32,22 @@
         border-radius: 12px;
         padding: 32px;
       }
+      .lang-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+        margin: 0 0 28px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--line);
+        font-size: 14px;
+      }
+      .lang-nav a {
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .lang-nav a:hover {
+        text-decoration: underline;
+      }
       h1 {
         margin: 0 0 8px;
         font-size: 28px;
@@ -60,66 +76,76 @@
   <body>
     <main>
       <article>
-        <h1>利用規約</h1>
-        <p class="meta">最終更新: 2026年12月20日 / 対象: TXT sampler Version 2.0</p>
+        <nav class="lang-nav" aria-label="Language">
+          <a href="#ja">日本語</a>
+          <a href="#en">English</a>
+          <a href="#es">Español</a>
+          <a href="#de">Deutsch</a>
+          <a href="#fr">Français</a>
+        </nav>
 
-        <p>この利用規約（以下、「本規約」といいます）は、TXT sampler（以下、「本アプリ」といいます）の利用条件を定めるものです。ユーザーは、本規約に同意したうえで本アプリを利用するものとします。</p>
+        <section id="ja" lang="ja">
+          <h1>利用規約</h1>
+          <p class="meta">最終更新: 2026年12月21日 / 対象: TXT sampler Version 2.1</p>
 
-        <h2>1. 適用</h2>
-        <p>本規約は、本アプリの利用に関するユーザーと開発者とのすべての関係に適用されます。</p>
+          <p>この利用規約（以下、「本規約」といいます）は、TXT sampler（以下、「本アプリ」といいます）の利用条件を定めるものです。ユーザーは、本規約に同意したうえで本アプリを利用するものとします。</p>
 
-        <h2>2. 本アプリの内容</h2>
-        <p>本アプリは、録音または読み込んだ音声サンプルをパッドに割り当て、シーケンスやプロジェクトとして管理し、対応する外部MIDI機器から演奏・編集操作を行えるiOS向けサンプラーアプリです。</p>
+          <h2>1. 適用</h2>
+          <p>本規約は、本アプリの利用に関するユーザーと開発者とのすべての関係に適用されます。</p>
 
-        <h2>3. ユーザーの責任</h2>
-        <p>ユーザーは、本アプリに読み込む音声、録音する音声、作成するプロジェクトおよび書き出した音源について、必要な権利または許諾を自身の責任で確認するものとします。第三者の著作権、著作隣接権、その他の権利を侵害しないよう注意してください。</p>
-        <p>ユーザーが本アプリを使用して作成、保存、共有、公開、配布、販売する音源その他の制作物については、ユーザー自身が一切の責任を負うものとします。</p>
+          <h2>2. 本アプリの内容</h2>
+          <p>本アプリは、録音または読み込んだ音声サンプルをパッドに割り当て、シーケンスやプロジェクトとして管理し、対応する外部MIDI機器から演奏・編集操作を行えるiOS向けサンプラーアプリです。</p>
 
-        <h2>4. 禁止事項</h2>
-        <ul>
-          <li>法令または公序良俗に反する行為</li>
-          <li>第三者の権利を侵害する音声データの利用</li>
-          <li>著作権、著作隣接権、肖像権、その他第三者の権利を侵害するサンプルまたは音源の作成、共有、公開、配布、販売</li>
-          <li>公序良俗に反するサンプルまたは音源の作成、共有、公開、配布、販売</li>
-          <li>本アプリの解析、改変、再配布、または不正利用</li>
-          <li>本アプリの運営または他のユーザーに不利益を与える行為</li>
-        </ul>
+          <h2>3. ユーザーの責任</h2>
+          <p>ユーザーは、本アプリに読み込む音声、録音する音声、作成するプロジェクトおよび書き出した音源について、必要な権利または許諾を自身の責任で確認するものとします。第三者の著作権、著作隣接権、その他の権利を侵害しないよう注意してください。</p>
+          <p>ユーザーが本アプリを使用して作成、保存、共有、公開、配布、販売する音源その他の制作物については、ユーザー自身が一切の責任を負うものとします。</p>
 
-        <h2>5. 課金（プレミアムプラン）について</h2>
-        <p>本アプリは無料でご利用いただけますが、一部機能に制限があります。「プレミアムプラン（買い切り）」をご購入いただくことで、すべての機能を利用できるようになります。</p>
-        <ul>
-          <li>プレミアムプランの決済は、Appleが提供する決済システム（StoreKit）を通じて行われます。</li>
-          <li>購入したプレミアムプランの復元は、アプリ内の「設定 &gt; About &gt; 購入を復元」から行うことができます。</li>
-          <li>本アプリのご利用には、本規約のほか、Appleが提供する<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">標準使用許諾契約（EULA）</a>が適用されます。</li>
-        </ul>
+          <h2>4. 禁止事項</h2>
+          <ul>
+            <li>法令または公序良俗に反する行為</li>
+            <li>第三者の権利を侵害する音声データの利用</li>
+            <li>著作権、著作隣接権、肖像権、その他第三者の権利を侵害するサンプルまたは音源の作成、共有、公開、配布、販売</li>
+            <li>公序良俗に反するサンプルまたは音源の作成、共有、公開、配布、販売</li>
+            <li>本アプリの解析、改変、再配布、または不正利用</li>
+            <li>本アプリの運営または他のユーザーに不利益を与える行為</li>
+          </ul>
 
-        <h2>6. データ管理</h2>
-        <p>本アプリのデータは主に端末内に保存されます。端末の故障、削除、OSの不具合、アプリの削除などによりデータが失われる可能性があります。重要なデータはユーザー自身の責任で管理してください。</p>
+          <h2>5. 課金（プレミアムプラン）について</h2>
+          <p>本アプリは無料でご利用いただけますが、一部機能に制限があります。「プレミアムプラン（買い切り）」をご購入いただくことで、すべての機能を利用できるようになります。</p>
+          <ul>
+            <li>プレミアムプランの決済は、Appleが提供する決済システム（StoreKit）を通じて行われます。</li>
+            <li>購入したプレミアムプランの復元は、アプリ内の「設定 &gt; プラン・ヘルプ &gt; 購入を復元」から行うことができます。</li>
+            <li>本アプリのご利用には、本規約のほか、Appleが提供する<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">標準使用許諾契約（EULA）</a>が適用されます。</li>
+          </ul>
 
-        <h2>7. 免責事項</h2>
-        <p>本アプリは現状のまま提供されます。開発者は、本アプリが常に正常に動作すること、すべての端末、iOSのバージョン、音声機器または外部MIDI機器と互換性があること、ならびに中断、遅延、信号欠落、誤入力またはデータ消失が発生しないことを保証しません。</p>
-        <p>ユーザーが著作権、著作隣接権、肖像権、その他第三者の権利を侵害するサンプルを使用した場合、または公序良俗に反するサンプルを使用して音源その他の制作物を作成、共有、公開、配布、販売した場合に生じるトラブル、請求、紛争または損害について、開発者は責任を負いません。</p>
-        <p>外部MIDI機器、ケーブル、変換アダプタ、USBハブ、電源、ファームウェア、iOS、通信環境または各メーカーの仕様に起因する接続不良、動作不良、遅延、信号欠落、誤入力、データ消失その他の損害について、開発者は責任を負いません。ユーザーは、音量を適切に管理し、ライブ演奏その他の重要な用途では事前に動作を確認するものとします。</p>
-        <p>Apple、通信事業者その他の第三者が提供するサービスの停止もしくは仕様変更、天災、停電、通信障害その他開発者が合理的に管理できない事由により生じた損害について、開発者は責任を負いません。</p>
-        <p>開発者の軽過失によってユーザーに損害が生じた場合、開発者が負う責任は、通常かつ直接の損害に限ります。この制限は、開発者に故意または重大な過失がある場合には適用されません。</p>
-        <p>外部MIDI機器自体の仕様、設定方法、接続方法、個別機器との互換性または動作確認に関するお問い合わせには対応していません。ただし、本アプリに起因すると考えられる不具合の報告は受け付けます。サポートフォームへの個別回答、修正、要望の採用または対応期限を保証するものではありません。</p>
+          <h2>6. データ管理</h2>
+          <p>本アプリのデータは主に端末内に保存されます。端末の故障、削除、OSの不具合、アプリの削除などによりデータが失われる可能性があります。重要なデータはユーザー自身の責任で管理してください。</p>
 
-        <h2>8. 仕様変更・提供停止</h2>
-        <p>開発者は、運営上または技術上の理由により、本アプリの仕様、機能、配信、アップデート、サポートまたは一部機能を、予告なく変更、中断もしくは終了することがあります。緊急またはやむを得ない場合を除き、可能な範囲で事前に案内します。</p>
-        <p>配信、アップデートまたはサポートの終了後も、利用環境が対応している限りインストール済みの本アプリを利用できる場合がありますが、将来のiOS、端末、Appleのサービスまたは外部機器での継続動作、再ダウンロードもしくは購入復元を保証するものではありません。</p>
+          <h2>7. 免責事項</h2>
+          <p>本アプリは現状のまま提供されます。開発者は、本アプリが常に正常に動作すること、すべての端末、iOSのバージョン、音声機器または外部MIDI機器と互換性があること、ならびに中断、遅延、信号欠落、誤入力またはデータ消失が発生しないことを保証しません。</p>
+          <p>ユーザーが著作権、著作隣接権、肖像権、その他第三者の権利を侵害するサンプルを使用した場合、または公序良俗に反するサンプルを使用して音源その他の制作物を作成、共有、公開、配布、販売した場合に生じるトラブル、請求、紛争または損害について、開発者は責任を負いません。</p>
+          <p>外部MIDI機器、ケーブル、変換アダプタ、USBハブ、電源、ファームウェア、iOS、通信環境または各メーカーの仕様に起因する接続不良、動作不良、遅延、信号欠落、誤入力、データ消失その他の損害について、開発者は責任を負いません。ユーザーは、音量を適切に管理し、ライブ演奏その他の重要な用途では事前に動作を確認するものとします。</p>
+          <p>Apple、通信事業者その他の第三者が提供するサービスの停止もしくは仕様変更、天災、停電、通信障害その他開発者が合理的に管理できない事由により生じた損害について、開発者は責任を負いません。</p>
+          <p>開発者の軽過失によってユーザーに損害が生じた場合、開発者が負う責任は、通常かつ直接の損害に限ります。この制限は、開発者に故意または重大な過失がある場合には適用されません。</p>
+          <p>外部MIDI機器自体の仕様、設定方法、接続方法、個別機器との互換性または動作確認に関するお問い合わせには対応していません。ただし、本アプリに起因すると考えられる不具合の報告は受け付けます。サポートフォームへの個別回答、修正、要望の採用または対応期限を保証するものではありません。</p>
 
-        <h2>9. 規約の変更</h2>
-        <p>開発者は、必要に応じて本規約を変更できるものとします。変更後の規約は、このページに掲載された時点で効力を生じます。</p>
+          <h2>8. 仕様変更・提供停止</h2>
+          <p>開発者は、運営上または技術上の理由により、本アプリの仕様、機能、配信、アップデート、サポートまたは一部機能を、予告なく変更、中断もしくは終了することがあります。緊急またはやむを得ない場合を除き、可能な範囲で事前に案内します。</p>
+          <p>配信、アップデートまたはサポートの終了後も、利用環境が対応している限りインストール済みの本アプリを利用できる場合がありますが、将来のiOS、端末、Appleのサービスまたは外部機器での継続動作、再ダウンロードもしくは購入復元を保証するものではありません。</p>
 
-        <h2>10. 準拠法</h2>
-        <p>本規約は日本法に準拠します。</p>
+          <h2>9. 規約の変更</h2>
+          <p>開発者は、必要に応じて本規約を変更できるものとします。変更後の規約は、このページに掲載された時点で効力を生じます。</p>
 
-        <h2>11. 関連リンク</h2>
-        <p><a href="./privacy.html">プライバシーポリシー</a></p>
+          <h2>10. 準拠法</h2>
+          <p>本規約は日本法に準拠します。</p>
 
-        <section class="translated" lang="en">
+          <h2>11. 関連リンク</h2>
+          <p><a href="./privacy.html#ja">プライバシーポリシー</a></p>
+        </section>
+
+        <section id="en" class="translated" lang="en">
           <h1>Terms of Use</h1>
-          <p class="meta">Last updated: December 20, 2026 / Applies to: TXT sampler Version 2.0</p>
+          <p class="meta">Last updated: December 21, 2026 / Applies to: TXT sampler Version 2.1</p>
 
           <p>These Terms of Use (the "Terms") set forth the conditions for using TXT sampler (the "App"). Users shall use the App after agreeing to these Terms.</p>
 
@@ -147,7 +173,7 @@
           <p>The App can be used for free, but some features are limited. By purchasing the "Premium Plan (one-time purchase)," users can use all features.</p>
           <ul>
             <li>Payment for the Premium Plan is processed through Apple's payment system (StoreKit).</li>
-            <li>The purchased Premium Plan can be restored from "Settings &gt; About &gt; Restore Purchases" in the App.</li>
+            <li>The purchased Premium Plan can be restored from "Settings &gt; Plan &amp; Help &gt; Restore Purchases" in the App.</li>
             <li>Use of the App is subject to these Terms and Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standard End User License Agreement (EULA)</a>.</li>
           </ul>
 
@@ -173,7 +199,184 @@
           <p>These Terms are governed by the laws of Japan.</p>
 
           <h2>11. Related Link</h2>
-          <p><a href="./privacy.html">Privacy Policy</a></p>
+          <p><a href="./privacy.html#en">Privacy Policy</a></p>
+        </section>
+
+        <section id="es" class="translated" lang="es">
+          <h1>Términos de uso</h1>
+          <p class="meta">Última actualización: 21 de diciembre de 2026 / Aplicable a: TXT sampler Version 2.1</p>
+
+          <p>Estos Términos de uso (los "Términos") establecen las condiciones para utilizar TXT sampler (la "App"). Los usuarios utilizarán la App tras aceptar estos Términos.</p>
+
+          <h2>1. Ámbito de aplicación</h2>
+          <p>Estos Términos se aplican a todas las relaciones entre los usuarios y el desarrollador respecto al uso de la App.</p>
+
+          <h2>2. Descripción de la App</h2>
+          <p>La App es una aplicación sampler para iOS que permite asignar muestras de audio grabadas o importadas a pads, gestionarlas como secuencias y proyectos, y utilizar controles de interpretación y edición desde dispositivos MIDI externos compatibles.</p>
+
+          <h2>3. Responsabilidad del usuario</h2>
+          <p>Los usuarios son responsables de confirmar que cuentan con los derechos o permisos necesarios para el audio importado en la App, el audio grabado con la App, los proyectos creados y el audio exportado. Deben procurar no infringir derechos de autor, derechos conexos ni otros derechos de terceros.</p>
+          <p>Los usuarios son los únicos responsables del audio y demás obras que creen, guarden, compartan, publiquen, distribuyan o vendan utilizando la App.</p>
+
+          <h2>4. Actos prohibidos</h2>
+          <ul>
+            <li>Actos que infrinjan las leyes o el orden público y las buenas costumbres</li>
+            <li>Uso de datos de audio que infrinjan derechos de terceros</li>
+            <li>Creación, uso compartido, publicación, distribución o venta de muestras o audio que infrinjan derechos de autor, derechos conexos, derechos de imagen u otros derechos de terceros</li>
+            <li>Creación, uso compartido, publicación, distribución o venta de muestras o audio contrarios al orden público y las buenas costumbres</li>
+            <li>Análisis, modificación, redistribución o uso no autorizado de la App</li>
+            <li>Actos que perjudiquen el funcionamiento de la App o a otros usuarios</li>
+          </ul>
+
+          <h2>5. Compras (Plan Premium)</h2>
+          <p>La App puede usarse de forma gratuita con algunas limitaciones. Al adquirir el "Plan Premium (pago único)", los usuarios pueden utilizar todas las funciones.</p>
+          <ul>
+            <li>El pago del Plan Premium se procesa mediante el sistema de pagos de Apple (StoreKit).</li>
+            <li>El Plan Premium adquirido puede restaurarse desde "Ajustes &gt; Plan y ayuda &gt; Restaurar compras" en la App.</li>
+            <li>El uso de la App está sujeto a estos Términos y al <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Contrato de licencia de usuario final estándar (EULA)</a> de Apple.</li>
+          </ul>
+
+          <h2>6. Gestión de datos</h2>
+          <p>Los datos de la App se almacenan principalmente en el dispositivo. Pueden perderse debido a fallos del dispositivo, borrado, problemas del sistema operativo, eliminación de la App u otras causas similares. Los usuarios son responsables de gestionar sus datos importantes.</p>
+
+          <h2>7. Exención de responsabilidad</h2>
+          <p>La App se proporciona tal cual. El desarrollador no garantiza que la App funcione siempre con normalidad, que sea compatible con todos los dispositivos, versiones de iOS, equipos de audio o dispositivos MIDI externos, ni que esté libre de interrupciones, latencia, pérdida de señales, entradas no deseadas o pérdida de datos.</p>
+          <p>El desarrollador no se hace responsable de problemas, reclamaciones, disputas o daños derivados de que un usuario utilice muestras que infrinjan derechos de autor, derechos conexos, derechos de imagen u otros derechos de terceros, o muestras contrarias al orden público para crear, compartir, publicar, distribuir o vender audio u otras obras.</p>
+          <p>El desarrollador no se hace responsable de fallos de conexión, mal funcionamiento, latencia, pérdida de señales, entradas no deseadas, pérdida de datos u otros daños causados por dispositivos MIDI externos, cables, adaptadores, concentradores USB, alimentación, firmware, iOS, entornos de comunicación o especificaciones de fabricantes. Los usuarios deben controlar adecuadamente el volumen y comprobar el funcionamiento antes de actuaciones en directo u otros usos importantes.</p>
+          <p>El desarrollador no se hace responsable de daños causados por la suspensión o modificación de servicios prestados por Apple, operadores de telecomunicaciones u otros terceros, desastres naturales, cortes de energía, fallos de comunicación u otros eventos fuera del control razonable del desarrollador.</p>
+          <p>Si un usuario sufre daños por negligencia leve del desarrollador, la responsabilidad del desarrollador se limita a los daños ordinarios y directos. Esta limitación no se aplica en casos de dolo o negligencia grave del desarrollador.</p>
+          <p>El desarrollador no ofrece soporte sobre especificaciones, configuración, métodos de conexión, compatibilidad o funcionamiento de dispositivos MIDI externos concretos. Sí se aceptan informes de errores que puedan deberse a la App. No se garantiza una respuesta individual, una corrección, la adopción de solicitudes ni un plazo de respuesta para el formulario de soporte.</p>
+
+          <h2>8. Cambios en las especificaciones y suspensión del servicio</h2>
+          <p>Por motivos operativos o técnicos, el desarrollador puede modificar, suspender o interrumpir las especificaciones, funciones, distribución, actualizaciones, soporte o determinadas características de la App sin previo aviso. Salvo emergencias o circunstancias inevitables, se avisará con antelación en la medida de lo razonablemente posible.</p>
+          <p>Tras finalizar la distribución, las actualizaciones o el soporte, una copia instalada de la App puede seguir funcionando mientras el entorno del usuario sea compatible. Sin embargo, no se garantiza el funcionamiento continuo en futuras versiones de iOS, dispositivos, servicios de Apple o hardware externo, ni futuras descargas o restauraciones de compra.</p>
+
+          <h2>9. Cambios en estos Términos</h2>
+          <p>El desarrollador puede modificar estos Términos cuando sea necesario. Los Términos revisados entran en vigor en el momento de su publicación en esta página.</p>
+
+          <h2>10. Ley aplicable</h2>
+          <p>Estos Términos se rigen por las leyes de Japón.</p>
+
+          <h2>11. Enlace relacionado</h2>
+          <p><a href="./privacy.html#es">Política de privacidad</a></p>
+        </section>
+
+        <section id="de" class="translated" lang="de">
+          <h1>Nutzungsbedingungen</h1>
+          <p class="meta">Letzte Aktualisierung: 21. Dezember 2026 / Gültig für: TXT sampler Version 2.1</p>
+
+          <p>Diese Nutzungsbedingungen (die „Bedingungen“) regeln die Voraussetzungen für die Nutzung von TXT sampler (die „App“). Nutzer verwenden die App erst nach Zustimmung zu diesen Bedingungen.</p>
+
+          <h2>1. Geltungsbereich</h2>
+          <p>Diese Bedingungen gelten für alle Beziehungen zwischen Nutzern und dem Entwickler im Zusammenhang mit der Nutzung der App.</p>
+
+          <h2>2. Beschreibung der App</h2>
+          <p>Die App ist eine iOS-Sampler-App, mit der aufgenommene oder importierte Audio-Samples Pads zugewiesen, als Sequenzen und Projekte verwaltet sowie über kompatible externe MIDI-Geräte gespielt und bearbeitet werden können.</p>
+
+          <h2>3. Verantwortung der Nutzer</h2>
+          <p>Nutzer sind selbst dafür verantwortlich sicherzustellen, dass sie über die erforderlichen Rechte oder Genehmigungen für in die App importiertes Audio, mit der App aufgenommenes Audio, erstellte Projekte und exportierte Audiodateien verfügen. Es ist darauf zu achten, keine Urheberrechte, Leistungsschutzrechte oder sonstigen Rechte Dritter zu verletzen.</p>
+          <p>Nutzer tragen die alleinige Verantwortung für Audiodateien und sonstige Werke, die sie mit der App erstellen, speichern, teilen, veröffentlichen, verbreiten oder verkaufen.</p>
+
+          <h2>4. Unzulässige Handlungen</h2>
+          <ul>
+            <li>Handlungen, die gegen Gesetze oder die guten Sitten verstoßen</li>
+            <li>Nutzung von Audiodaten, die Rechte Dritter verletzen</li>
+            <li>Erstellung, Weitergabe, Veröffentlichung, Verbreitung oder Verkauf von Samples oder Audiodateien, die Urheber-, Leistungsschutz-, Persönlichkeits- oder sonstige Rechte Dritter verletzen</li>
+            <li>Erstellung, Weitergabe, Veröffentlichung, Verbreitung oder Verkauf von Samples oder Audiodateien, die gegen die öffentliche Ordnung oder die guten Sitten verstoßen</li>
+            <li>Analyse, Veränderung, Weiterverbreitung oder unbefugte Nutzung der App</li>
+            <li>Handlungen, die den Betrieb der App oder andere Nutzer beeinträchtigen</li>
+          </ul>
+
+          <h2>5. Käufe (Premium-Plan)</h2>
+          <p>Die App kann kostenlos mit eingeschränktem Funktionsumfang genutzt werden. Durch den Kauf des „Premium-Plans (Einmalkauf)“ werden alle Funktionen freigeschaltet.</p>
+          <ul>
+            <li>Die Zahlung für den Premium-Plan erfolgt über das Zahlungssystem von Apple (StoreKit).</li>
+            <li>Ein gekaufter Premium-Plan kann in der App unter „Einstellungen &gt; Plan &amp; Hilfe &gt; Käufe wiederherstellen“ wiederhergestellt werden.</li>
+            <li>Für die Nutzung der App gelten neben diesen Bedingungen die <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standard-Endbenutzer-Lizenzvereinbarung (EULA)</a> von Apple.</li>
+          </ul>
+
+          <h2>6. Datenverwaltung</h2>
+          <p>App-Daten werden hauptsächlich lokal auf dem Gerät gespeichert. Durch Gerätedefekte, Löschung, Betriebssystemfehler, Deinstallation der App oder ähnliche Ursachen können Daten verloren gehen. Nutzer sind für die Sicherung wichtiger Daten selbst verantwortlich.</p>
+
+          <h2>7. Haftungsausschluss</h2>
+          <p>Die App wird im Ist-Zustand bereitgestellt. Der Entwickler übernimmt keine Gewähr dafür, dass die App stets fehlerfrei funktioniert, mit jedem Gerät, jeder iOS-Version, jedem Audiogerät oder externen MIDI-Gerät kompatibel ist oder frei von Unterbrechungen, Latenz, Signalverlusten, Fehleingaben oder Datenverlust bleibt.</p>
+          <p>Der Entwickler haftet nicht für Probleme, Ansprüche, Streitigkeiten oder Schäden, die entstehen, wenn Nutzer Samples verwenden, die Rechte Dritter verletzen oder gegen die guten Sitten verstoßen, um damit Audio oder andere Werke zu erstellen, zu teilen, zu veröffentlichen, zu verbreiten oder zu verkaufen.</p>
+          <p>Der Entwickler haftet nicht für Verbindungsfehler, Fehlfunktionen, Latenz, Signalverluste, Fehleingaben, Datenverlust oder sonstige Schäden durch externe MIDI-Geräte, Kabel, Adapter, USB-Hubs, Stromversorgung, Firmware, iOS, Kommunikationsumgebungen oder Herstellerspezifikationen. Nutzer müssen die Lautstärke angemessen regeln und die Funktion vor Live-Auftritten oder anderen wichtigen Einsätzen vorab prüfen.</p>
+          <p>Der Entwickler haftet nicht für Schäden durch Ausfälle oder Änderungen von Diensten von Apple, Telekommunikationsanbietern oder Dritten, Naturkatastrophen, Stromausfälle, Kommunikationsstörungen oder andere Ereignisse außerhalb der zumutbaren Kontrolle des Entwicklers.</p>
+          <p>Entsteht einem Nutzer durch leichte Fahrlässigkeit des Entwicklers ein Schaden, ist die Haftung auf gewöhnliche und unmittelbare Schäden beschränkt. Diese Beschränkung gilt nicht bei Vorsatz oder grober Fahrlässigkeit des Entwicklers.</p>
+          <p>Der Entwickler bietet keinen Support für Spezifikationen, Einrichtung, Anschlussmethoden, Kompatibilität oder Betrieb einzelner externer MIDI-Geräte. Meldungen über vermutete Fehler der App werden entgegengenommen. Eine individuelle Antwort, Fehlerbehebung, Umsetzung von Wünschen oder bestimmte Antwortzeiten für das Support-Formular werden nicht garantiert.</p>
+
+          <h2>8. Änderungen und Einstellung des Dienstes</h2>
+          <p>Aus betrieblichen oder technischen Gründen kann der Entwickler Spezifikationen, Funktionen, Vertrieb, Updates, Support oder einzelne Teile der App ohne vorherige Ankündigung ändern, aussetzen oder einstellen. Außer in Notfällen oder unvermeidbaren Situationen erfolgt nach Möglichkeit eine vorherige Information.</p>
+          <p>Nach Ende von Vertrieb, Updates oder Support bleibt eine installierte App möglicherweise nutzbar, solange die Umgebung kompatibel ist. Ein dauerhafter Betrieb mit künftigen iOS-Versionen, Geräten, Apple-Diensten oder externer Hardware sowie erneute Downloads oder Kaufwiederherstellungen werden jedoch nicht garantiert.</p>
+
+          <h2>9. Änderungen dieser Bedingungen</h2>
+          <p>Der Entwickler kann diese Bedingungen bei Bedarf ändern. Die geänderten Bedingungen treten mit ihrer Veröffentlichung auf dieser Seite in Kraft.</p>
+
+          <h2>10. Anwendbares Recht</h2>
+          <p>Diese Bedingungen unterliegen dem Recht Japans.</p>
+
+          <h2>11. Weiterführender Link</h2>
+          <p><a href="./privacy.html#de">Datenschutzerklärung</a></p>
+        </section>
+
+        <section id="fr" class="translated" lang="fr">
+          <h1>Conditions d'utilisation</h1>
+          <p class="meta">Dernière mise à jour : 21 décembre 2026 / Applicable à : TXT sampler Version 2.1</p>
+
+          <p>Les présentes Conditions d'utilisation (les « Conditions ») définissent les modalités d'utilisation de TXT sampler (l'« App »). Les utilisateurs doivent accepter ces Conditions avant d'utiliser l'App.</p>
+
+          <h2>1. Champ d'application</h2>
+          <p>Les présentes Conditions s'appliquent à toutes les relations entre les utilisateurs et le développeur concernant l'utilisation de l'App.</p>
+
+          <h2>2. Description de l'App</h2>
+          <p>L'App est une application sampleur pour iOS permettant d'assigner des samples audio enregistrés ou importés à des pads, de les gérer sous forme de séquences et de projets, et d'utiliser des commandes de jeu et d'édition depuis des appareils MIDI externes compatibles.</p>
+
+          <h2>3. Responsabilité de l'utilisateur</h2>
+          <p>Les utilisateurs sont responsables de vérifier qu'ils disposent des droits ou autorisations nécessaires pour l'audio importé, l'audio enregistré, les projets créés et l'audio exporté avec l'App. Ils doivent veiller à ne pas porter atteinte aux droits d'auteur, droits voisins ou autres droits de tiers.</p>
+          <p>Les utilisateurs sont seuls responsables des fichiers audio et autres œuvres qu'ils créent, enregistrent, partagent, publient, distribuent ou vendent à l'aide de l'App.</p>
+
+          <h2>4. Actes interdits</h2>
+          <ul>
+            <li>Actes contraires aux lois, à l'ordre public ou aux bonnes mœurs</li>
+            <li>Utilisation de données audio portant atteinte aux droits de tiers</li>
+            <li>Création, partage, publication, distribution ou vente de samples ou d'audio portant atteinte aux droits d'auteur, droits voisins, droit à l'image ou autres droits de tiers</li>
+            <li>Création, partage, publication, distribution ou vente de samples ou d'audio contraires à l'ordre public ou aux bonnes mœurs</li>
+            <li>Analyse, modification, redistribution ou utilisation non autorisée de l'App</li>
+            <li>Actes nuisant au fonctionnement de l'App ou à d'autres utilisateurs</li>
+          </ul>
+
+          <h2>5. Achats (Offre Premium)</h2>
+          <p>L'App peut être utilisée gratuitement avec certaines limitations. L'achat de l'« Offre Premium (achat unique) » permet d'accéder à l'ensemble des fonctionnalités.</p>
+          <ul>
+            <li>Le paiement de l'Offre Premium est traité via le système de paiement d'Apple (StoreKit).</li>
+            <li>L'Offre Premium achetée peut être restaurée depuis « Réglages &gt; Offre et aide &gt; Restaurer les achats » dans l'App.</li>
+            <li>L'utilisation de l'App est soumise aux présentes Conditions ainsi qu'au <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Contrat de licence utilisateur final standard (EULA)</a> d'Apple.</li>
+          </ul>
+
+          <h2>6. Gestion des données</h2>
+          <p>Les données de l'App sont principalement stockées sur l'appareil. Elles peuvent être perdues en cas de panne de l'appareil, de suppression, de problème du système d'exploitation, de désinstallation de l'App ou pour toute cause similaire. Les utilisateurs sont responsables de la sauvegarde de leurs données importantes.</p>
+
+          <h2>7. Clause de non-responsabilité</h2>
+          <p>L'App est fournie en l'état. Le développeur ne garantit pas que l'App fonctionnera toujours normalement, qu'elle sera compatible avec tous les appareils, versions d'iOS, équipements audio ou appareils MIDI externes, ni qu'elle sera exempte d'interruptions, de latence, de perte de signal, de saisies involontaires ou de perte de données.</p>
+          <p>Le développeur n'est pas responsable des litiges, réclamations ou dommages résultant de l'utilisation par un utilisateur de samples portant atteinte aux droits de tiers ou contraires à l'ordre public pour créer, partager, publier, distribuer ou vendre de l'audio ou d'autres œuvres.</p>
+          <p>Le développeur n'est pas responsable des pannes de connexion, dysfonctionnements, latences, pertes de signal, saisies involontaires, pertes de données ou autres dommages causés par des appareils MIDI externes, câbles, adaptateurs, hubs USB, alimentations, firmwares, iOS, environnements réseau ou spécifications des fabricants. Les utilisateurs doivent gérer le volume de manière appropriée et vérifier le fonctionnement avant toute prestation en direct ou usage important.</p>
+          <p>Le développeur n'est pas responsable des dommages causés par l'interruption ou la modification de services fournis par Apple, des opérateurs de télécommunications ou d'autres tiers, des catastrophes naturelles, pannes de courant, défaillances de communication ou autres événements échappant au contrôle raisonnable du développeur.</p>
+          <p>En cas de dommage subi par un utilisateur suite à une négligence légère du développeur, la responsabilité du développeur est limitée aux dommages ordinaires et directs. Cette limitation ne s'applique pas en cas de faute intentionnelle ou de négligence grave du développeur.</p>
+          <p>Le développeur ne fournit pas d'assistance concernant les spécifications, la configuration, le branchement, la compatibilité ou le fonctionnement d'appareils MIDI externes individuels. Les signalements de bugs présumés liés à l'App sont acceptés, sans garantie de réponse individuelle, de correctif, d'adoption d'une demande ni de délai de réponse via le formulaire de support.</p>
+
+          <h2>8. Modifications et interruption du service</h2>
+          <p>Pour des raisons opérationnelles ou techniques, le développeur peut modifier, suspendre ou interrompre sans préavis les spécifications, fonctionnalités, la distribution, les mises à jour, le support ou certaines fonctions de l'App. Sauf urgence ou cas de force majeure, un préavis sera communiqué dans la mesure du raisonnable.</p>
+          <p>Après la fin de la distribution, des mises à jour ou du support, une copie déjà installée de l'App peut rester utilisable tant que l'environnement de l'utilisateur reste compatible. Toutefois, le fonctionnement futur avec de nouvelles versions d'iOS, de nouveaux appareils, les services Apple ou du matériel externe, ainsi que les futurs retéléchargements ou restaurations d'achats, ne sont pas garantis.</p>
+
+          <h2>9. Modification des Conditions</h2>
+          <p>Le développeur peut modifier les présentes Conditions si nécessaire. Les Conditions révisées prennent effet dès leur publication sur cette page.</p>
+
+          <h2>10. Droit applicable</h2>
+          <p>Les présentes Conditions sont régies par le droit japonais.</p>
+
+          <h2>11. Lien associé</h2>
+          <p><a href="./privacy.html#fr">Politique de confidentialité</a></p>
         </section>
       </article>
     </main>
